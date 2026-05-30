@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.pdf
+ocr_run.py
+curs_legislatie.md
+.DS_Store
+Thumbs.db
