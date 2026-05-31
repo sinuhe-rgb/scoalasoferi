@@ -9,158 +9,183 @@ registerChapter({
     {
       title: "Hemoragii",
       content: `
-### Oprirea hemoragiilor
+Gravitatea unei **hemoragii** depinde de **viteza** și **cantitatea** sângerării. Primul ajutor constă în realizarea **hemostazei** — oprirea sângerării cât mai rapid posibil.
 
-**Hemoragia** reprezintă pierderea de sânge ca urmare a lezării unui vas de sânge. Primul ajutor corect poate salva viața victimei.
+### Hemoragii la membre
 
-### Garoul
-
-La nivelul **membrelor** (brațe, picioare), hemoragiile mari se opresc prin aplicarea unui **garou**:
-
-- Se aplică **deasupra plăgii**, între rană și inimă
-- Se folosește o bandă lată (cravată, fâșie de pânză), **nu sârmă sau sfoară** subțire
+- Se aplică un **garou deasupra rănii** (între rană și inimă)
 - Garoul se menține **maximum 2 ore**
-- Se atașează un **bilețel cu ora exactă** a aplicării garoului
-- La fiecare 30 de minute se slăbește ușor garoul pentru câteva secunde, pentru a permite circulația sângelui
+- Se notează pe un **bilețel ora și minutul** aplicării garoului, bilețelul fiind fixat vizibil pe victimă
+- Garoul trebuie slăbit periodic pentru a permite circulația sângelui
 
-### Pansamentul compresiv
+### Hemoragii la trunchi
 
-La nivelul **trunchiului** (piept, abdomen), unde garoul nu poate fi aplicat, se utilizează **pansamentul compresiv**:
+- La nivelul trunchiului, unde garoul nu poate fi aplicat, se folosește un **pansament compresiv** din **tifon steril**
+- Pansamentul se aplică direct pe rană și se apasă ferm
 
-- Se aplică **comprese sterile** peste plagă
-- Se apasă ferm și se fixează cu bandaj strâns
+### Transportul victimei cu hemoragie
 
-### Poziția victimei cu hemoragie
+- Până la transport, victima se așază cu **picioarele mai sus decât capul** — procedeu numit **autotransfuzie**, care ajută la menținerea circulației sângelui către organele vitale
+- Transportul la unitatea medicală se face **imediat** după oprirea hemoragiei
 
-Până la transportul victimei la o unitate medicală, aceasta trebuie așezată cu **picioarele ridicate** (pentru a favoriza circulația sângelui către organele vitale).
-
-> **Important:** Nu se scoate niciodată un corp străin înfipt într-o plagă. Se imobilizează corpul străin și se transportă victima la spital.
+> **Important:** Hemostaza trebuie realizată cât mai rapid. Pierderea unei cantități mari de sânge pune viața în pericol.
 `,
       quizzes: [
         {
-          question: "Care este durata maximă de aplicare a garoului?",
+          question: "Cât timp se poate menține garoul aplicat pe un membru?",
           options: [
-            "30 de minute",
-            "1 oră",
-            "2 ore",
-            "4 ore"
+            "Maximum 2 ore",
+            "Maximum 4 ore",
+            "Maximum 30 de minute",
+            "Până la sosirea ambulanței, indiferent de durată"
           ],
-          correctIndex: 2,
-          explanation: "Garoul se menține maximum 2 ore. Se atașează un bilețel cu ora exactă a aplicării pentru ca medicii să știe de cât timp este aplicat."
+          correctIndex: 0,
+          explanation: "Garoul se menține maximum 2 ore. Depășirea acestui interval poate provoca leziuni grave ale țesuturilor prin lipsa circulației sanguine."
         },
         {
-          question: "Ce metodă se folosește pentru oprirea hemoragiei la nivelul trunchiului?",
+          question: "Ce se notează pe bilețelul atașat garoului?",
           options: [
-            "Garou",
-            "Pansament compresiv",
-            "Garou și pansament compresiv simultan",
-            "Imobilizare cu atele"
+            "Numele victimei și grupa sanguină",
+            "Ora și minutul aplicării garoului",
+            "Tipul hemoragiei și cauza accidentului",
+            "Numărul de telefon al salvării"
           ],
           correctIndex: 1,
-          explanation: "La nivelul trunchiului (piept, abdomen) se folosește pansamentul compresiv, deoarece garoul nu poate fi aplicat în aceste zone."
+          explanation: "Pe bilețelul atașat garoului se notează ora și minutul aplicării, pentru ca personalul medical să știe cât timp a fost aplicat."
         }
       ]
     },
     {
-      title: "Fracturi și leziuni ale coloanei vertebrale",
+      title: "Fracturi",
       content: `
-### Fracturile — principii de prim ajutor
-
-**Fractura** reprezintă ruperea unui os și poate fi deschisă (cu rană vizibilă) sau închisă.
+**Fracturile** se recunosc după **deformarea zonei** afectate sau, în cazul unei **fracturi deschise**, după fragmentele osoase vizibile prin rană.
 
 ### Imobilizarea fracturilor
 
-- Se folosesc **atele rigide** (scânduri, bastoane, materiale improvizate)
-- Atelele trebuie să fie suficient de lungi pentru a **cuprinde articulațiile** de deasupra și de dedesubtul fracturii
-- Nu se încearcă **reducerea** (repunerea osului la loc) de către persoane necalificate
-- Se imobilizează membrul **în poziția în care a fost găsit**
+Se realizează cu **atele** care trebuie să îndeplinească următoarele condiții:
+- Să fie **rigide** (din lemn, carton tare, metal sau materiale improvizate)
+- Să **nu fie prea grele**
+- Să fie suficient de lungi pentru a cuprinde **zona fracturată** și **articulațiile alăturate** (de deasupra și de dedesubtul fracturii)
+- Se fixează ferm, dar fără a comprima excesiv zona afectată
 
-### Fracturi ale coloanei vertebrale
+### Fracturi de coloană vertebrală
 
-Fracturile coloanei vertebrale sunt extrem de periculoase, deoarece pot provoca **leziuni ale măduvei spinării** și paralizie.
+> **ATENȚIE MAXIMĂ:** La fracturile de coloană vertebrală, victima **NU se mișcă**!
 
-- **NU se mișcă victima** sub nicio formă — mișcarea poate agrava leziunile medulare
-- Dacă este absolut necesar să fie ridicată, se menține **aliniamentul cap–gât–trunchi** (în bloc, cu ajutorul a minimum 3 persoane)
-- Se așteaptă echipajul de urgență (**112**) care dispune de echipamente speciale de imobilizare
+- Dacă scoaterea victimei din vehicul este absolut necesară (pericol de incendiu, explozie):
+  - Se ridică cu **maximă atenție**
+  - Se menține în **același plan capul, gâtul și trunchiul**
+  - Nu se îndoaie și nu se răsucește coloana vertebrală
+- **Transportul** se face cu un **autovehicul cu platformă**, victima fiind **imobilizată pe spate**, evitându-se orice **zdruncinare**
 
-> **Regulă de aur:** Dacă suspectați o fractură de coloană, **NU mișcați victima**! Orice mișcare necontrolată poate provoca paralizie permanentă.
+> **Important:** Mișcarea incorectă a unei victime cu fractură de coloană poate provoca **paralizie permanentă** sau deces prin lezarea măduvei spinării.
 `,
       quizzes: [
         {
-          question: "Cum se procedează în cazul suspiciunii de fractură de coloană vertebrală?",
+          question: "Ce trebuie făcut în cazul unei fracturi de coloană vertebrală?",
           options: [
+            "Victima nu se mișcă și se așteaptă echipajul medical",
             "Se ridică victima imediat și se transportă la spital",
-            "Se întoarce victima pe o parte",
-            "NU se mișcă victima; se așteaptă echipajul de urgență",
-            "Se imobilizează cu atele zona fracturii"
+            "Se aplică un garou pe zona fracturată",
+            "Se întoarce victima pe burtă"
           ],
-          correctIndex: 2,
-          explanation: "În cazul suspiciunii de fractură de coloană vertebrală, victima NU se mișcă. Mișcarea poate provoca leziuni ale măduvei spinării și paralizie permanentă. Se așteaptă echipajul de urgență."
+          correctIndex: 0,
+          explanation: "La fracturile de coloană vertebrală, victima NU se mișcă. Mișcarea incorectă poate provoca leziuni ale măduvei spinării, cu risc de paralizie permanentă."
         }
       ]
     },
     {
-      title: "Stop respirator, stop cardiac și alte urgențe",
+      title: "Stop respirator și stop cardiac",
       content: `
 ### Stopul respirator
 
-Când victima **nu respiră**, se aplică **respirația artificială** (gură la gură sau gură la nas):
+- Se verifică dacă victima respiră folosind o **oglindă** ținută la buze — dacă se aburește, victima respiră
+- Dacă victima nu respiră, se începe imediat **respirația artificială**
 
-- Victima se așază pe **spate**, pe o suprafață tare
-- Se dă capul victimei **pe spate** (hiperextensia capului) pentru a elibera căile respiratorii
-- Se pensează nasul și se suflă aer în gura victimei (gură la gură) sau se acoperă gura și se suflă pe nas (gură la nas)
-- Ritmul: aproximativ **12–15 insuflări pe minut** la adult
+**Procedeul de respirație artificială:**
+- Se așază victima **pe spate** cu **capul dat pe spate** (hiperextensia capului), pentru deschiderea căilor respiratorii
+- Se practică respirația **gură la gură**: se astupă nasul victimei și se suflă aer în gura acesteia
+- Dacă gura victimei este **încleștată**, se folosește procedeul **gură la nas**: se acoperă gura victimei și se suflă aer prin nas
 
 ### Stopul cardiac
 
-Când inima victimei **nu mai bate**, se aplică **masajul cardiac extern**:
+- Se recunoaște prin **lipsa** sau **slăbirea pulsului**
+- Pulsul se verifică la artera carotidă (pe gât) sau la încheietura mâinii
 
-- Victima se așază **cu fața în sus** pe o **suprafață tare** (nu pe pat sau saltea)
-- Se aplică **apăsări ritmice** în **zona inimii** (jumătatea inferioară a sternului)
-- Ritmul: aproximativ **100–120 de compresii pe minut**
-- Se alternează cu respirația artificială: **30 compresii + 2 insuflări**
+**Masajul cardiac extern:**
+- Victima se așază pe o **suprafață tare** (asfalt, podea), cu **fața în sus**
+- Se aplică **apăsare ritmică** cu **podul palmelor** suprapuse, în **zona inimii** (jumătatea inferioară a sternului)
+- Se alternează masajul cardiac cu respirația artificială
 
-### Victimele inconștiente
-
-Victimele **inconștiente** care respiră normal se așază pe **spate** cu **capul întors într-o parte**, pentru a preveni sufocarea cu propria limbă sau cu eventualele vărsături.
-
-### Arsurile
-
-Victimele cu **arsuri** grave necesită **transport urgent** la o unitate medicală specializată (centru de arși).
-
-### Substanțe dezinfectante
-
-Pentru dezinfectarea plăgilor se pot utiliza:
-
-- **Tinctură de iod**
-- **Alcool medicinal**
-- **Apă oxigenată**
-- **Cloramină**
-
-> **Atenție:** Dezinfectantele se aplică doar pe plăgile superficiale. Plăgile adânci se acoperă cu comprese sterile și se prezintă medicului.
+> **Important:** Masajul cardiac se efectuează **exclusiv pe suprafață tare**. Nu se efectuează pe pat sau alte suprafețe moi, deoarece acestea absorb forța compresiilor și fac manevrele ineficiente.
 `,
       quizzes: [
         {
-          question: "Pe ce suprafață trebuie așezată victima pentru masajul cardiac extern?",
+          question: "Ce procedeu se aplică în cazul stopului respirator?",
           options: [
-            "Pe o saltea moale, pentru confortul victimei",
-            "Pe o suprafață tare, cu fața în sus",
-            "Pe o parte (poziție laterală)",
-            "Pe burtă, cu capul într-o parte"
+            "Respirație artificială gură la gură sau gură la nas",
+            "Masaj cardiac extern",
+            "Aplicarea unui garou pe gât",
+            "Administrarea de medicamente"
           ],
-          correctIndex: 1,
-          explanation: "Masajul cardiac extern se efectuează cu victima așezată cu fața în sus, pe o suprafață tare (nu pe pat sau saltea), pentru ca apăsările să fie eficiente."
+          correctIndex: 0,
+          explanation: "În cazul stopului respirator se practică respirația artificială prin procedeul gură la gură sau, dacă gura victimei este încleștată, gură la nas."
         },
         {
-          question: "Cum se poziționează o victimă inconștientă care respiră normal?",
+          question: "Pe ce suprafață se efectuează masajul cardiac extern?",
           options: [
-            "Pe burtă, cu brațele pe lângă corp",
-            "Așezată pe un scaun, cu capul pe spate",
-            "Pe spate, cu capul întors într-o parte",
-            "În picioare, sprijinită de un perete"
+            "Pe pat, pentru confortul victimei",
+            "Pe suprafață tare, cu victima cu fața în sus",
+            "Pe suprafață moale, cu victima pe o parte",
+            "Pe orice suprafață, poziția nu contează"
           ],
-          correctIndex: 2,
-          explanation: "Victimele inconștiente care respiră normal se așază pe spate cu capul întors într-o parte, pentru a preveni sufocarea cu propria limbă sau cu eventualele vărsături."
+          correctIndex: 1,
+          explanation: "Masajul cardiac extern se efectuează pe o suprafață tare (asfalt, podea), cu victima cu fața în sus, pentru ca apăsările să fie eficiente."
+        }
+      ]
+    },
+    {
+      title: "Alte situații de prim ajutor",
+      content: `
+### Victimele inconștiente
+
+- Se așază **pe spate** cu **capul într-o parte**
+- Această poziție asigură **respirația** și previne sufocarea cu lichide (vomă, sânge) sau cu propria limbă
+- Se verifică permanent dacă victima respiră
+
+### Arsuri
+
+- Victimele cu **arsuri** necesită **transport urgent** la unitatea medicală
+- Nu se aplică creme, unguente sau alte substanțe pe arsuri fără indicația medicului
+
+### Verificări înainte de transport
+
+Înainte de transportul oricărei victime la spital, se verifică obligatoriu:
+- **Funcția respiratorie** — victima respiră?
+- **Funcția circulatorie** — are puls?
+- Se asigură stabilizarea funcțiilor vitale înainte de orice deplasare
+
+### Dezinfectarea rănilor
+
+Rănile se pot dezinfecta cu următoarele substanțe din trusa de prim ajutor:
+- **Tinctură de iod**
+- **Alcool** medicinal
+- **Apă oxigenată**
+- **Cloramină**
+
+> **Important:** Dezinfectarea rănii previne infecțiile și trebuie efectuată cât mai curând posibil.
+`,
+      quizzes: [
+        {
+          question: "Cum se așază victimele inconștiente?",
+          options: [
+            "Pe spate cu capul într-o parte",
+            "Pe burtă cu capul ridicat",
+            "În picioare, sprijinite de un zid",
+            "Într-un scaun, cu centura de siguranță"
+          ],
+          correctIndex: 0,
+          explanation: "Victimele inconștiente se așază pe spate cu capul într-o parte, pentru a asigura respirația și a preveni sufocarea cu lichide (vomă, sânge)."
         }
       ]
     }

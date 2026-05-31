@@ -4,6 +4,8 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Școala de Șoferi – Curs Legislație",
   description: "Curs interactiv de legislație rutieră cu grile de autoevaluare",
+  viewport: "width=device-width, initial-scale=1, viewport-fit=cover",
+  themeColor: "#1a2332",
 };
 
 export default function RootLayout({

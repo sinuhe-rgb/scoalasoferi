@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { chapters } from "@/data/chapters";
+import { chapters } from "@/data/index";
 
 export default function Sidebar({ activeSlug }: { activeSlug?: string }) {
   const [open, setOpen] = useState(false);

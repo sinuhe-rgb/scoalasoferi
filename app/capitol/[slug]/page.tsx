@@ -25,7 +25,7 @@ export default function Capitol({ params }: { params: { slug: string } }) {
           <h2>{chapter.icon} {chapter.title}</h2>
         </div>
         <ChapterPage sections={chapter.sections} />
-        <div style={{ padding: "0 48px 48px" }}>
+        <div className="chapter-nav-wrap">
           <div className="chapter-nav-bottom">
             {prev ? (
               <Link href={`/capitol/${prev.slug}`} className="nav-btn">
